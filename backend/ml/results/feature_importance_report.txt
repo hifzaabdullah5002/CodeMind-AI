@@ -1,0 +1,19 @@
+Top TF-IDF terms per category (Logistic Regression coefficients):
+
+API Error:
+api (3.00), http (1.43), api orders (1.15), orders (1.01), api payments (0.87), payments create (0.87), api v2 (0.80), reports (0.80), v2 reports (0.80), request (0.80)
+
+Flutter Error:
+null (1.72), called (1.19), dart (1.13), type (1.08), productlist (1.01), assertion (1.00), navigator (0.98), value (0.95), getter (0.95), overflowed (0.93)
+
+Git Error:
+fatal (1.82), branch (1.62), error (1.55), merge (1.23), conflict (1.22), git (1.01), refs (0.96), changes (0.95), replaced (0.88), warning lf (0.88)
+
+Gradle Error:
+task (2.19), gradle (1.61), app (1.51), task app (1.35), resolve (1.27), com (1.19), version (1.14), android (1.09), build (1.02), com android (0.91)
+
+Python Error:
+py (2.61), module (1.20), py line (1.08), typeerror (1.03), nameerror (0.93), defined (0.93), errno (0.82), dict (0.73), accessing dict (0.73), accessing (0.73)
+
+SQL Error:
+table (1.52), column (1.32), operationalerror (1.28), error (1.18), constraint (1.13), 42s02 (1.13), exist (1.02), 42000 (0.94), constraint failed (0.90), integrityerror (0.90)

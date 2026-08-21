@@ -1,0 +1,40 @@
+# Secrets / local env (defensive -- none committed today, keep it that way)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Backend storage (regenerated at runtime)
+backend/storage/uploads/*
+backend/storage/chroma/*
+backend/storage/app.db
+!backend/storage/uploads/.gitkeep
+!backend/storage/chroma/.gitkeep
+
+# Flutter
+frontend/build/
+# unscoped so it also catches frontend/web/.dart_tool -- `flutter run -d chrome`
+# has been known to drop a full throwaway Chrome device profile there
+.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/**/generated_plugin_registrant.dart
+frontend/**/generated_plugin_registrant.cc
+frontend/**/generated_plugin_registrant.h
+frontend/**/generated_plugins.cmake
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Flutter SDK (installed alongside the project, not part of it)
+flutter_sdk.zip

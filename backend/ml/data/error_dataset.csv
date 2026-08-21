@@ -1,0 +1,559 @@
+message,category
+The getter 'data' was called on null in chat_screen.dart.,Flutter Error
+KeyError: 'role' when accessing dict in main.py,Python Error
+FormatException: Unexpected character at offset 325 while parsing JSON in user_model.dart,Flutter Error
+"ConnectionRefusedError: [Errno 111] Connection refused, raised in server.py",Python Error
+ERROR 1049 (42000): Unknown database 'sessions',SQL Error
+Execution failed for task ':app:assembleRelease'.,Gradle Error
+"RangeError (index): Invalid value: Valid value range is empty: 0, in login_page.dart",Flutter Error
+Plugin with id 'com.android.application' not found for task lintVitalRelease,Gradle Error
+"ConnectionRefusedError: [Errno 111] Connection refused, raised in utils.py",Python Error
+ValueError: invalid literal for int() with base 10: 'abc' in main.py,Python Error
+503 Service Unavailable: /api/v2/reports is temporarily down,API Error
+Duplicate class found in modules jetified-com.squareup.retrofit2:retrofit:2.9.0 and jetified-com.android.tools.build:gradle:7.4.2,Gradle Error
+CORS policy: No 'Access-Control-Allow-Origin' header is present on /api/payments/create,API Error
+django.db.utils.ProgrammingError: column accounts.amount does not exist,SQL Error
+Unhandled Exception: type 'Null' is not a subtype of type 'String' in UserCard,Flutter Error
+HTTP 404 Not Found: The requested endpoint /api/auth/login does not exist,API Error
+Execution failed for task ':app:dexBuilderDebug'. AAPT2 error,Gradle Error
+CORS policy: No 'Access-Control-Allow-Origin' header is present on /api/products/search,API Error
+Bad state: Stream has already been listened to.,Flutter Error
+org.gradle.api.GradleException: Could not create task ':app:lintVitalRelease'.,Gradle Error
+Gradle build daemon disappeared unexpectedly during task mergeDebugResources,Gradle Error
+error: Your local changes to the following files would be overwritten by merge: main.py,Git Error
+Failed assertion: line 187 pos 221: 'child != null': is not true.,Flutter Error
+"psycopg2.errors.UndefinedTable: relation ""orders"" does not exist",SQL Error
+org.gradle.api.GradleException: Could not create task ':app:kaptDebugKotlin'.,Gradle Error
+GraphQL error: Cannot query field 'email' on type 'Query' at /api/auth/login,API Error
+TypeError: 'django' object is not callable in utils.py,Python Error
+HTTP 400 Bad Request: missing required field 'token' calling /api/auth/login,API Error
+RenderFlex overflowed by 203 pixels on the bottom.,Flutter Error
+MissingPluginException(No implementation found for method getPlatformVersion on channel device_info),Flutter Error
+ERROR 1062 (23000): Duplicate entry for key 'amount' in table payments,SQL Error
+ERROR 1452: Cannot add or update a child row: a foreign key constraint fails on inventory,SQL Error
+TimeoutError: Request to /api/v1/users timed out after 183 seconds,API Error
+FormatException: Unexpected character at offset 415 while parsing JSON in main.dart,Flutter Error
+fatal: unable to access 'https://github.com/user/repo.git': SSL certificate problem,Git Error
+ERROR 1049 (42000): Unknown database 'inventory',SQL Error
+ConnectionError: Failed to establish a new connection: [Errno 111] Connection refused to /api/payments/create,API Error
+ModuleNotFoundError: No module named 'numpy',Python Error
+Could not find method implementation() for arguments in build.gradle line 24,Gradle Error
+ERROR 1062 (23000): Duplicate entry for key 'price' in table logs,SQL Error
+Plugin with id 'com.android.application' not found for task processDebugResources,Gradle Error
+"Navigator operation requested with a context that does not include a Navigator, in ChatBubble.",Flutter Error
+error: cannot pull with rebase: You have unstaged changes in widgets.dart,Git Error
+org.gradle.api.GradleException: Could not create task ':app:processDebugResources'.,Gradle Error
+fatal: unable to access 'https://api.example.com/v1/users': SSL certificate problem,Git Error
+502 Bad Gateway from /api/v1/users,API Error
+NameError: name 'status' is not defined,Python Error
+ERROR 1452: Cannot add or update a child row: a foreign key constraint fails on transactions,SQL Error
+warning: LF will be replaced by CRLF in utils.py,Git Error
+error: cannot lock ref 'refs/heads/release/v2': is at 155 but expected 393,Git Error
+warning: LF will be replaced by CRLF in models.py,Git Error
+error: pathspec 'feature/payments' did not match any file(s) known to git,Git Error
+TimeoutError: Request to /api/v2/reports timed out after 407 seconds,API Error
+CORS policy: No 'Access-Control-Allow-Origin' header is present on /api/orders,API Error
+Could not resolve org.jetbrains.kotlin:kotlin-stdlib:1.8.0.,Gradle Error
+TimeoutError: Request to /api/v1/users timed out after 117 seconds,API Error
+Vertical viewport was given unbounded height inside ProfileAvatar.,Flutter Error
+error: cannot pull with rebase: You have unstaged changes in api_service.dart,Git Error
+Unable to resolve dependency for ':app@debug/compileClasspath': Could not resolve com.google.firebase:firebase-auth:22.1.0,Gradle Error
+TimeoutError: Request to /api/orders timed out after 47 seconds,API Error
+ERROR 1146 (42S02): Table 'inventory' doesn't exist,SQL Error
+CONFLICT (content): Merge conflict in models.py,Git Error
+Duplicate class found in modules jetified-com.google.firebase:firebase-auth:22.1.0 and jetified-com.google.firebase:firebase-auth:22.1.0,Gradle Error
+"type 'String' is not a subtype of type 'int' in type cast, thrown in ProductList",Flutter Error
+Execution failed for task ':app:processDebugResources'. AAPT2 error,Gradle Error
+Duplicate class found in modules jetified-com.google.firebase:firebase-auth:22.1.0 and jetified-com.android.tools.build:gradle:7.4.2,Gradle Error
+error: Your branch is behind 'upstream/develop' by 163 commits,Git Error
+error: Your branch is behind 'origin/feature-branch' by 47 commits,Git Error
+com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives for task compileDebugKotlin,Gradle Error
+ZeroDivisionError: division by zero in views.py line 232,Python Error
+HTTP 401 Unauthorized: Invalid or missing authentication token calling /api/orders,API Error
+Unable to resolve dependency for ':app@debug/compileClasspath': Could not resolve androidx.appcompat:appcompat:1.6.1,Gradle Error
+The getter 'data' was called on null in home_screen.dart.,Flutter Error
+Failed assertion: line 275 pos 230: 'child != null': is not true.,Flutter Error
+error: cannot pull with rebase: You have unstaged changes in app.py,Git Error
+The following NoSuchMethodError was thrown building HomeScreen: Null check operator used on a null value.,Flutter Error
+ValueError: invalid literal for int() with base 10: 'abc' in app.py,Python Error
+Could not find androidx.appcompat:appcompat:1.6.1.,Gradle Error
+HTTP 403 Forbidden: You do not have permission to access /api/products/search,API Error
+error: cannot lock ref 'refs/heads/feature/login': is at 457 but expected 94,Git Error
+fatal: unable to auto-detect email address,Git Error
+"pyodbc.ProgrammingError: ('42S02', ""[42S02] Invalid object name 'payments'"")",SQL Error
+"Traceback (most recent call last):
+  File ""utils.py"", line 435, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+Minimum supported Gradle version is 7.0. Current version is 7.2.,Gradle Error
+The following NoSuchMethodError was thrown building CustomButton: Null check operator used on a null value.,Flutter Error
+Failed assertion: line 366 pos 160: 'child != null': is not true.,Flutter Error
+"Traceback (most recent call last):
+  File ""views.py"", line 500, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+Invalid API key provided for /api/payments/create,API Error
+KeyError: 'order_id' when accessing dict in utils.py,Python Error
+ERROR 1064 (42000): You have an error in your SQL syntax near 'FROM inventory',SQL Error
+fatal: The current branch develop has no upstream branch.,Git Error
+ERROR 1049 (42000): Unknown database 'logs',SQL Error
+Could not determine the dependencies of task ':app:mergeReleaseResources'.,Gradle Error
+HTTP 500 Internal Server Error at /api/products/search,API Error
+django.db.utils.ProgrammingError: column users.role does not exist,SQL Error
+sqlalchemy.exc.OperationalError: table accounts has no column named amount,SQL Error
+Could not determine the dependencies of task ':app:processDebugResources'.,Gradle Error
+"type 'String' is not a subtype of type 'int' in type cast, thrown in LoginPage",Flutter Error
+Gradle build daemon disappeared unexpectedly during task assembleRelease,Gradle Error
+fatal: refusing to merge unrelated histories,Git Error
+Gradle build daemon disappeared unexpectedly during task processDebugResources,Gradle Error
+NameError: name 'order_id' is not defined,Python Error
+A RenderFlex overflowed by 500 pixels on the right in ProductList.,Flutter Error
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host for /api/products/search,API Error
+org.gradle.api.GradleException: Could not create task ':app:assembleRelease'.,Gradle Error
+Could not find com.squareup.retrofit2:retrofit:2.9.0.,Gradle Error
+sqlalchemy.exc.OperationalError: table transactions has no column named name,SQL Error
+ERROR 1146 (42S02): Table 'logs' doesn't exist,SQL Error
+Could not get unknown property 'flutter' for project ':app' during task assembleDebug,Gradle Error
+ERROR 1049 (42000): Unknown database 'payments',SQL Error
+fatal: The current branch hotfix/crash has no upstream branch.,Git Error
+ERROR 1064 (42000): You have an error in your SQL syntax near 'FROM accounts',SQL Error
+ERROR 1146 (42S02): Table 'accounts' doesn't exist,SQL Error
+Invalid API key provided for /api/v1/users,API Error
+"Traceback (most recent call last):
+  File ""config.py"", line 155, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+IndexError: list index out of range in app.py,Python Error
+PermissionError: [Errno 13] Permission denied: 'auth.py',Python Error
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:mergeDebugResources',Gradle Error
+503 Service Unavailable: /api/orders is temporarily down,API Error
+ConnectionError: Failed to establish a new connection: [Errno 111] Connection refused to /api/products/search,API Error
+Invalid API key provided for /api/v2/reports,API Error
+error: Your local changes to the following files would be overwritten by merge: models.py,Git Error
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:compileFlutterBuildDebug',Gradle Error
+Permission denied (publickey).,Git Error
+error: Your branch is behind 'origin/feature-branch' by 447 commits,Git Error
+"Navigator operation requested with a context that does not include a Navigator, in UserCard.",Flutter Error
+Unable to find method 'com.android.build.gradle.internal.dsl.BaseAppModuleExtension.order_id',Gradle Error
+HTTP 400 Bad Request: missing required field 'token' calling /api/v2/reports,API Error
+error: cannot pull with rebase: You have unstaged changes in main.dart,Git Error
+FileNotFoundError: [Errno 2] No such file or directory: 'models.py',Python Error
+KeyError: 'email' when accessing dict in handlers.py,Python Error
+setState() called after dispose(): LoginPage widget,Flutter Error
+Assertion failed: 'items.isNotEmpty' in app_state.dart line 250,Flutter Error
+TimeoutError: Request to /api/v1/users timed out after 157 seconds,API Error
+KeyError: 'price' when accessing dict in config.py,Python Error
+fatal: A branch named 'main' already exists.,Git Error
+TypeError: 'redis' object is not callable in server.py,Python Error
+Minimum supported Gradle version is 7.2. Current version is 8.0.,Gradle Error
+503 Service Unavailable: /api/auth/login is temporarily down,API Error
+ZeroDivisionError: division by zero in app.py line 165,Python Error
+TimeoutError: Request to /api/v2/reports timed out after 112 seconds,API Error
+"ConnectionRefusedError: [Errno 111] Connection refused, raised in database.py",Python Error
+"psycopg2.errors.UndefinedTable: relation ""logs"" does not exist",SQL Error
+"setState() or markNeedsBuild() called during build, thrown in ProfileAvatar.",Flutter Error
+FileNotFoundError: [Errno 2] No such file or directory: 'views.py',Python Error
+"Traceback (most recent call last):
+  File ""main.py"", line 53, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+ERROR 1062 (23000): Duplicate entry for key 'amount' in table accounts,SQL Error
+ConnectionError: Failed to establish a new connection: [Errno 111] Connection refused to /api/orders,API Error
+ValueError: invalid literal for int() with base 10: 'abc' in database.py,Python Error
+FormatException: Unexpected character at offset 241 while parsing JSON in widgets.dart,Flutter Error
+error: Your branch is behind 'origin/main' by 87 commits,Git Error
+"RangeError (index): Invalid value: Valid value range is empty: 0, in widgets.dart",Flutter Error
+PermissionError: [Errno 13] Permission denied: 'main.py',Python Error
+error: Your branch is behind 'origin/feature-branch' by 163 commits,Git Error
+"psycopg2.errors.UndefinedTable: relation ""sessions"" does not exist",SQL Error
+TimeoutError: Request to /api/orders timed out after 302 seconds,API Error
+TimeoutError: Request to /api/v2/reports timed out after 166 seconds,API Error
+ERROR 1062 (23000): Duplicate entry for key 'user_id' in table orders,SQL Error
+SDK location not found. Define a valid SDK location with an ANDROID_HOME environment variable,Gradle Error
+sqlite3.IntegrityError: UNIQUE constraint failed: customers.user_id,SQL Error
+ERROR 1146 (42S02): Table 'products' doesn't exist,SQL Error
+error: cannot lock ref 'refs/heads/hotfix/crash': is at 34 but expected 53,Git Error
+error: Your branch is behind 'origin/main' by 391 commits,Git Error
+fatal: unable to access 'https://github.com/user/repo.git': Could not resolve host: github.com,Git Error
+ERROR 1054 (42S22): Unknown column 'order_id' in 'field list',SQL Error
+"Manifest merger failed with multiple errors, see logs, task packageDebug",Gradle Error
+error: Your local changes to the following files would be overwritten by merge: user_model.dart,Git Error
+setState() called after dispose(): UserCard widget,Flutter Error
+Class 'ProfileAvatar' has no instance getter 'length'.,Flutter Error
+HTTP 404 Not Found: The requested endpoint /api/products/search does not exist,API Error
+ERROR 1452: Cannot add or update a child row: a foreign key constraint fails on sessions,SQL Error
+IndentationError: unexpected indent in auth.py at line 413,Python Error
+sqlalchemy.exc.OperationalError: table transactions has no column named role,SQL Error
+502 Bad Gateway from /api/products/search,API Error
+HTTP 400 Bad Request: missing required field 'status' calling /api/auth/login,API Error
+"setState() or markNeedsBuild() called during build, thrown in CustomButton.",Flutter Error
+FormatException: Unexpected character at offset 27 while parsing JSON in api_service.dart,Flutter Error
+ERROR 1264: Out of range value for column 'amount' at row 250,SQL Error
+error: Your branch is behind 'origin/main' by 82 commits,Git Error
+"Navigator operation requested with a context that does not include a Navigator, in ProfileAvatar.",Flutter Error
+ConnectionError: Failed to establish a new connection: [Errno 111] Connection refused to /api/v1/users,API Error
+503 Service Unavailable: /api/v1/users is temporarily down,API Error
+sqlite3.IntegrityError: UNIQUE constraint failed: customers.price,SQL Error
+ImportError: cannot import name 'app' from 'flask',Python Error
+sqlalchemy.exc.OperationalError: table inventory has no column named status,SQL Error
+TimeoutError: Request to /api/v2/reports timed out after 339 seconds,API Error
+Could not find androidx.core:core-ktx:1.9.0.,Gradle Error
+Could not get unknown property 'flutter' for project ':app' during task dexBuilderDebug,Gradle Error
+django.db.utils.ProgrammingError: column sessions.email does not exist,SQL Error
+com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives for task assembleDebug,Gradle Error
+CONFLICT (content): Merge conflict in user_model.dart,Git Error
+fatal: The current branch main has no upstream branch.,Git Error
+JSONDecodeError: Expecting value: line 1 column 1 (char 0) from /api/products/search,API Error
+fatal: not a git repository (or any of the parent directories): .git,Git Error
+org.gradle.api.GradleException: Could not create task ':app:mergeDebugResources'.,Gradle Error
+ZeroDivisionError: division by zero in main.py line 414,Python Error
+HTTP 404 Not Found: The requested endpoint /api/payments/create does not exist,API Error
+fatal: remote origin already exists.,Git Error
+error: Your branch is behind 'origin/main' by 156 commits,Git Error
+HTTP 401 Unauthorized: Invalid or missing authentication token calling /api/products/search,API Error
+PermissionError: [Errno 13] Permission denied: 'views.py',Python Error
+ModuleNotFoundError: No module named 'flask',Python Error
+org.gradle.api.GradleException: Could not create task ':app:mergeReleaseResources'.,Gradle Error
+Plugin with id 'com.android.application' not found for task mergeReleaseResources,Gradle Error
+Deadlock found when trying to get lock on table products; try restarting transaction,SQL Error
+ERROR 1452: Cannot add or update a child row: a foreign key constraint fails on payments,SQL Error
+HTTP 401 Unauthorized: Invalid or missing authentication token calling /api/v1/users,API Error
+AttributeError: module 'numpy' has no attribute 'run',Python Error
+fatal: Authentication failed for 'https://github.com/user/repo.git',Git Error
+error: Your local changes to the following files would be overwritten by merge: home_screen.dart,Git Error
+ModuleNotFoundError: No module named 'pytest',Python Error
+IndexError: list index out of range in models.py,Python Error
+RenderFlex overflowed by 47 pixels on the bottom.,Flutter Error
+ERROR 1064 (42000): You have an error in your SQL syntax near 'FROM logs',SQL Error
+"Traceback (most recent call last):
+  File ""handlers.py"", line 486, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+ImportError: cannot import name 'app' from 'numpy',Python Error
+"RangeError (index): Invalid value: Valid value range is empty: 0, in home_screen.dart",Flutter Error
+TimeoutError: Request to /api/auth/login timed out after 245 seconds,API Error
+Failed assertion: line 211 pos 257: 'child != null': is not true.,Flutter Error
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:packageDebug',Gradle Error
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host for /api/auth/login,API Error
+fatal: A branch named 'feature/payments' already exists.,Git Error
+error: Your branch is behind 'origin/feature-branch' by 263 commits,Git Error
+Unhandled Exception: type 'Null' is not a subtype of type 'String' in LoginPage,Flutter Error
+"setState() or markNeedsBuild() called during build, thrown in UserCard.",Flutter Error
+Execution failed for task ':app:kaptDebugKotlin'.,Gradle Error
+The following NoSuchMethodError was thrown building LoginPage: Null check operator used on a null value.,Flutter Error
+HTTP 401 Unauthorized: Invalid or missing authentication token calling /api/auth/login,API Error
+fatal: Authentication failed for 'https://github.com/team/project.git',Git Error
+django.db.utils.ProgrammingError: column users.token does not exist,SQL Error
+sqlite3.IntegrityError: UNIQUE constraint failed: products.order_id,SQL Error
+django.db.utils.ProgrammingError: column products.amount does not exist,SQL Error
+TypeError: 'sqlalchemy' object is not callable in views.py,Python Error
+"psycopg2.errors.UndefinedTable: relation ""customers"" does not exist",SQL Error
+error: Your local changes to the following files would be overwritten by merge: server.py,Git Error
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 77,Python Error
+Could not find method implementation() for arguments in build.gradle line 88,Gradle Error
+error: failed to push some refs to 'origin/feature-branch',Git Error
+Plugin with id 'com.android.application' not found for task kaptDebugKotlin,Gradle Error
+ERROR 1064 (42000): You have an error in your SQL syntax near 'FROM customers',SQL Error
+ZeroDivisionError: division by zero in models.py line 439,Python Error
+com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives for task lintVitalRelease,Gradle Error
+OperationalError: (sqlite3.OperationalError) no such table: orders,SQL Error
+ERROR 1452: Cannot add or update a child row: a foreign key constraint fails on products,SQL Error
+error: Your branch is behind 'origin/main' by 196 commits,Git Error
+com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives for task compileReleaseJavaWithJavac,Gradle Error
+FileNotFoundError: [Errno 2] No such file or directory: 'auth.py',Python Error
+HTTP 401 Unauthorized: Invalid or missing authentication token calling /api/payments/create,API Error
+FormatException: Unexpected character at offset 2 while parsing JSON in widgets.dart,Flutter Error
+HTTP 403 Forbidden: You do not have permission to access /api/orders,API Error
+A RenderFlex overflowed by 188 pixels on the right in HomeScreen.,Flutter Error
+CONFLICT (content): Merge conflict in server.py,Git Error
+KeyError: 'user_id' when accessing dict in app.py,Python Error
+KeyError: 'name' when accessing dict in auth.py,Python Error
+Could not resolve com.squareup.retrofit2:retrofit:2.9.0.,Gradle Error
+FormatException: Unexpected character at offset 209 while parsing JSON in api_service.dart,Flutter Error
+error: cannot lock ref 'refs/heads/develop': is at 34 but expected 248,Git Error
+503 Service Unavailable: /api/payments/create is temporarily down,API Error
+setState() called after dispose(): ProfileAvatar widget,Flutter Error
+"RangeError (index): Invalid value: Valid value range is empty: 0, in app_state.dart",Flutter Error
+sqlite3.IntegrityError: UNIQUE constraint failed: users.created_at,SQL Error
+Class 'ProductList' has no instance getter 'length'.,Flutter Error
+com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives for task kaptDebugKotlin,Gradle Error
+ERROR 1146 (42S02): Table 'users' doesn't exist,SQL Error
+"type 'String' is not a subtype of type 'int' in type cast, thrown in ChatBubble",Flutter Error
+ERROR 1054 (42S22): Unknown column 'amount' in 'field list',SQL Error
+NameError: name 'user_id' is not defined,Python Error
+"Manifest merger failed with multiple errors, see logs, task processDebugResources",Gradle Error
+HTTP 400 Bad Request: missing required field 'email' calling /api/auth/login,API Error
+OperationalError: (sqlite3.OperationalError) no such table: inventory,SQL Error
+sqlalchemy.exc.OperationalError: table transactions has no column named status,SQL Error
+RenderFlex overflowed by 255 pixels on the bottom.,Flutter Error
+HTTP 400 Bad Request: missing required field 'created_at' calling /api/payments/create,API Error
+OperationalError: (sqlite3.OperationalError) no such table: products,SQL Error
+error: failed to push some refs to 'origin/main',Git Error
+ERROR 1452: Cannot add or update a child row: a foreign key constraint fails on customers,SQL Error
+ERROR 1054 (42S22): Unknown column 'role' in 'field list',SQL Error
+AttributeError: 'NoneType' object has no attribute 'name' in models.py,Python Error
+sqlite3.IntegrityError: UNIQUE constraint failed: orders.token,SQL Error
+"psycopg2.errors.UndefinedTable: relation ""inventory"" does not exist",SQL Error
+ERROR 1146 (42S02): Table 'payments' doesn't exist,SQL Error
+Deadlock found when trying to get lock on table logs; try restarting transaction,SQL Error
+setState() called after dispose(): ProductList widget,Flutter Error
+HTTP 500 Internal Server Error at /api/v2/reports,API Error
+error: Your branch is behind 'upstream/develop' by 236 commits,Git Error
+AttributeError: 'NoneType' object has no attribute 'amount' in views.py,Python Error
+fatal: Authentication failed for 'https://api.example.com/v1/users',Git Error
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 337,Python Error
+Execution failed for task ':app:packageDebug'. AAPT2 error,Gradle Error
+JSONDecodeError: Expecting value: line 1 column 1 (char 0) from /api/v2/reports,API Error
+sqlalchemy.exc.OperationalError: table sessions has no column named user_id,SQL Error
+ERROR 1049 (42000): Unknown database 'customers',SQL Error
+ERROR 1264: Out of range value for column 'amount' at row 40,SQL Error
+"MySQLdb._exceptions.OperationalError: (1045, ""Access denied for user"")",SQL Error
+Unable to find method 'com.android.build.gradle.internal.dsl.BaseAppModuleExtension.price',Gradle Error
+error: cannot lock ref 'refs/heads/release/v2': is at 405 but expected 18,Git Error
+Execution failed for task ':app:compileDebugKotlin'.,Gradle Error
+fatal: A branch named 'bugfix/api-timeout' already exists.,Git Error
+error: pathspec 'feature/login' did not match any file(s) known to git,Git Error
+ERROR 1049 (42000): Unknown database 'users',SQL Error
+Could not find com.google.android.material:material:1.9.0.,Gradle Error
+Assertion failed: 'items.isNotEmpty' in widgets.dart line 187,Flutter Error
+Could not resolve io.flutter:flutter_embedding:1.0.0.,Gradle Error
+django.db.utils.ProgrammingError: column customers.order_id does not exist,SQL Error
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:processDebugResources',Gradle Error
+ERROR: syntax error at or near 'SELEC' in query on products,SQL Error
+Failed assertion: line 233 pos 168: 'child != null': is not true.,Flutter Error
+ConnectionError: Failed to establish a new connection: [Errno 111] Connection refused to /api/auth/login,API Error
+OperationalError: (sqlite3.OperationalError) no such table: payments,SQL Error
+FormatException: Unexpected character at offset 413 while parsing JSON in user_model.dart,Flutter Error
+error: cannot pull with rebase: You have unstaged changes in login_page.dart,Git Error
+HTTP 404 Not Found: The requested endpoint /api/v2/reports does not exist,API Error
+"Navigator operation requested with a context that does not include a Navigator, in CustomButton.",Flutter Error
+Could not find com.android.tools.build:gradle:7.4.2.,Gradle Error
+HTTP 429 Too Many Requests: Rate limit exceeded on /api/products/search,API Error
+error: Your branch is behind 'upstream/develop' by 141 commits,Git Error
+HTTP 404 Not Found: The requested endpoint /api/v1/users does not exist,API Error
+"ConnectionRefusedError: [Errno 111] Connection refused, raised in config.py",Python Error
+"Traceback (most recent call last):
+  File ""app.py"", line 450, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+TypeError: 'numpy' object is not callable in server.py,Python Error
+sqlalchemy.exc.OperationalError: table inventory has no column named created_at,SQL Error
+NameError: name 'amount' is not defined,Python Error
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 3,Python Error
+Minimum supported Gradle version is 8.0. Current version is 7.2.,Gradle Error
+SQLSTATE[HY000] [2002] Connection refused connecting to database,SQL Error
+HTTP 422 Unprocessable Entity: validation failed for /api/payments/create,API Error
+IndentationError: unexpected indent in auth.py at line 437,Python Error
+error: pathspec 'feature/dark-mode' did not match any file(s) known to git,Git Error
+error: pathspec 'hotfix/crash' did not match any file(s) known to git,Git Error
+sqlite3.IntegrityError: UNIQUE constraint failed: accounts.role,SQL Error
+The getter 'data' was called on null in app_state.dart.,Flutter Error
+RecursionError: maximum recursion depth exceeded in models.py,Python Error
+Minimum supported Gradle version is 8.0. Current version is 8.1.,Gradle Error
+error: Your branch is behind 'upstream/develop' by 43 commits,Git Error
+HTTP 429 Too Many Requests: Rate limit exceeded on /api/orders,API Error
+Execution failed for task ':app:compileReleaseJavaWithJavac'.,Gradle Error
+Class 'UserCard' has no instance getter 'length'.,Flutter Error
+ImportError: cannot import name 'app' from 'boto3',Python Error
+fatal: A branch named 'hotfix/crash' already exists.,Git Error
+error: Your branch is behind 'origin/main' by 499 commits,Git Error
+"RangeError (index): Invalid value: Valid value range is empty: 0, in main.dart",Flutter Error
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool for /api/orders,API Error
+error: Your local changes to the following files would be overwritten by merge: login_page.dart,Git Error
+502 Bad Gateway from /api/auth/login,API Error
+HTTP 429 Too Many Requests: Rate limit exceeded on /api/v1/users,API Error
+LateInitializationError: Field '_controller' has not been initialized.,Flutter Error
+ERROR 1062 (23000): Duplicate entry for key 'token' in table users,SQL Error
+AssertionError: expected 59 but got 135 in config.py,Python Error
+ERROR 1064 (42000): You have an error in your SQL syntax near 'FROM users',SQL Error
+setState() called after dispose(): CustomButton widget,Flutter Error
+fatal: unable to access 'https://github.com/team/project.git': Could not resolve host: github.com,Git Error
+warning: LF will be replaced by CRLF in chat_screen.dart,Git Error
+AttributeError: module 'pytest' has no attribute 'run',Python Error
+Minimum supported Gradle version is 8.0. Current version is 6.9.,Gradle Error
+Could not find method implementation() for arguments in build.gradle line 144,Gradle Error
+fatal: A branch named 'feature/login' already exists.,Git Error
+GraphQL error: Cannot query field 'amount' on type 'Query' at /api/orders,API Error
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0),Python Error
+ERROR 1054 (42S22): Unknown column 'user_id' in 'field list',SQL Error
+Unable to resolve dependency for ':app@debug/compileClasspath': Could not resolve io.flutter:flutter_embedding:1.0.0,Gradle Error
+error: Your branch is behind 'origin/main' by 459 commits,Git Error
+Could not find method implementation() for arguments in build.gradle line 293,Gradle Error
+503 Service Unavailable: /api/products/search is temporarily down,API Error
+"Manifest merger failed with multiple errors, see logs, task lintVitalRelease",Gradle Error
+TimeoutError: Request to /api/products/search timed out after 292 seconds,API Error
+"RangeError (index): Invalid value: Valid value range is empty: 0, in user_model.dart",Flutter Error
+AttributeError: 'NoneType' object has no attribute 'name' in config.py,Python Error
+IndentationError: unexpected indent in utils.py at line 426,Python Error
+error: cannot lock ref 'refs/heads/feature/login': is at 395 but expected 161,Git Error
+HTTP 422 Unprocessable Entity: validation failed for /api/v1/users,API Error
+Class 'CustomButton' has no instance getter 'length'.,Flutter Error
+Minimum supported Gradle version is 7.2. Current version is 7.0.,Gradle Error
+Could not find org.jetbrains.kotlin:kotlin-stdlib:1.8.0.,Gradle Error
+Unhandled Exception: type 'Null' is not a subtype of type 'String' in HomeScreen,Flutter Error
+ModuleNotFoundError: No module named 'redis',Python Error
+HTTP 422 Unprocessable Entity: validation failed for /api/products/search,API Error
+Could not determine the dependencies of task ':app:kaptDebugKotlin'.,Gradle Error
+Class 'HomeScreen' has no instance getter 'length'.,Flutter Error
+Could not get unknown property 'flutter' for project ':app' during task mergeDebugResources,Gradle Error
+Assertion failed: 'items.isNotEmpty' in widgets.dart line 195,Flutter Error
+Assertion failed: 'items.isNotEmpty' in user_model.dart line 226,Flutter Error
+warning: LF will be replaced by CRLF in home_screen.dart,Git Error
+"Manifest merger failed with multiple errors, see logs, task kaptDebugKotlin",Gradle Error
+CONFLICT (content): Merge conflict in database.py,Git Error
+AssertionError: expected 323 but got 208 in auth.py,Python Error
+error: cannot pull with rebase: You have unstaged changes in app_state.dart,Git Error
+ERROR 1264: Out of range value for column 'created_at' at row 53,SQL Error
+error: Your local changes to the following files would be overwritten by merge: chat_screen.dart,Git Error
+error: Your local changes to the following files would be overwritten by merge: config.py,Git Error
+Class 'LoginPage' has no instance getter 'length'.,Flutter Error
+Assertion failed: 'items.isNotEmpty' in home_screen.dart line 220,Flutter Error
+error: cannot lock ref 'refs/heads/hotfix/crash': is at 185 but expected 323,Git Error
+HTTP 403 Forbidden: You do not have permission to access /api/v2/reports,API Error
+Unable to resolve dependency for ':app@debug/compileClasspath': Could not resolve androidx.core:core-ktx:1.9.0,Gradle Error
+A RenderFlex overflowed by 253 pixels on the right in AppDrawer.,Flutter Error
+Could not resolve all files for configuration ':app:debugRuntimeClasspath'.,Gradle Error
+"type 'String' is not a subtype of type 'int' in type cast, thrown in UserCard",Flutter Error
+Minimum supported Gradle version is 8.1. Current version is 8.0.,Gradle Error
+Assertion failed: 'items.isNotEmpty' in chat_screen.dart line 154,Flutter Error
+Unable to find method 'com.android.build.gradle.internal.dsl.BaseAppModuleExtension.name',Gradle Error
+KeyError: 'status' when accessing dict in database.py,Python Error
+error: RPC failed; curl 56 GnuTLS recv error (-9),Git Error
+A RenderFlex overflowed by 473 pixels on the right in ChatBubble.,Flutter Error
+Vertical viewport was given unbounded height inside ProductList.,Flutter Error
+IntegrityError: NOT NULL constraint failed: payments.token,SQL Error
+TypeError: __init__() missing 1 required positional argument: 'request',Python Error
+"Navigator operation requested with a context that does not include a Navigator, in LoginPage.",Flutter Error
+ModuleNotFoundError: No module named 'sqlalchemy',Python Error
+Class 'ChatBubble' has no instance getter 'length'.,Flutter Error
+HTTP 500 Internal Server Error at /api/orders,API Error
+setState() called after dispose(): AppDrawer widget,Flutter Error
+The following NoSuchMethodError was thrown building ChatBubble: Null check operator used on a null value.,Flutter Error
+"setState() or markNeedsBuild() called during build, thrown in AppDrawer.",Flutter Error
+"pyodbc.ProgrammingError: ('42S02', ""[42S02] Invalid object name 'accounts'"")",SQL Error
+GraphQL error: Cannot query field 'email' on type 'Query' at /api/v2/reports,API Error
+warning: LF will be replaced by CRLF in database.py,Git Error
+Plugin with id 'com.android.application' not found for task assembleRelease,Gradle Error
+FormatException: Unexpected character at offset 446 while parsing JSON in login_page.dart,Flutter Error
+error: Your local changes to the following files would be overwritten by merge: database.py,Git Error
+django.db.utils.ProgrammingError: column accounts.name does not exist,SQL Error
+JSONDecodeError: Expecting value: line 1 column 1 (char 0) from /api/payments/create,API Error
+IndexError: list index out of range in views.py,Python Error
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 272,Python Error
+requests.exceptions.SSLError: certificate verify failed calling /api/orders,API Error
+TimeoutError: Request to /api/v2/reports timed out after 419 seconds,API Error
+HTTP 422 Unprocessable Entity: validation failed for /api/v2/reports,API Error
+IndentationError: unexpected indent in views.py at line 135,Python Error
+Could not determine the dependencies of task ':app:dexBuilderDebug'.,Gradle Error
+TypeError: 'flask' object is not callable in database.py,Python Error
+"Navigator operation requested with a context that does not include a Navigator, in ProductList.",Flutter Error
+NameError: name 'email' is not defined,Python Error
+Unable to resolve dependency for ':app@debug/compileClasspath': Could not resolve org.jetbrains.kotlin:kotlin-stdlib:1.8.0,Gradle Error
+Deadlock found when trying to get lock on table inventory; try restarting transaction,SQL Error
+Deadlock found when trying to get lock on table users; try restarting transaction,SQL Error
+Execution failed for task ':app:kaptDebugKotlin'. AAPT2 error,Gradle Error
+HTTP 500 Internal Server Error at /api/payments/create,API Error
+Gradle build daemon disappeared unexpectedly during task compileFlutterBuildDebug,Gradle Error
+IntegrityError: NOT NULL constraint failed: transactions.status,SQL Error
+ImportError: cannot import name 'app' from 'pytest',Python Error
+IntegrityError: NOT NULL constraint failed: transactions.email,SQL Error
+error: Your local changes to the following files would be overwritten by merge: utils.py,Git Error
+TimeoutError: Request to /api/payments/create timed out after 376 seconds,API Error
+fatal: A branch named 'release/v2' already exists.,Git Error
+error: cannot lock ref 'refs/heads/develop': is at 95 but expected 130,Git Error
+"PlatformException(PERMISSION_DENIED, User denied permission, null, null)",Flutter Error
+ERROR 1062 (23000): Duplicate entry for key 'name' in table sessions,SQL Error
+Could not find method implementation() for arguments in build.gradle line 73,Gradle Error
+ERROR 1452: Cannot add or update a child row: a foreign key constraint fails on logs,SQL Error
+"Traceback (most recent call last):
+  File ""utils.py"", line 491, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+sqlite3.IntegrityError: UNIQUE constraint failed: customers.created_at,SQL Error
+TypeError: 'pytest' object is not callable in views.py,Python Error
+Assertion failed: 'items.isNotEmpty' in home_screen.dart line 485,Flutter Error
+CONFLICT (content): Merge conflict in main.dart,Git Error
+Could not resolve com.android.tools.build:gradle:7.4.2.,Gradle Error
+Unhandled Exception: type 'Null' is not a subtype of type 'String' in ProductList,Flutter Error
+CONFLICT (content): Merge conflict in api_service.dart,Git Error
+Minimum supported Gradle version is 7.0. Current version is 6.9.,Gradle Error
+Unhandled Exception: type 'Null' is not a subtype of type 'String' in AppDrawer,Flutter Error
+"The method 'toString' was called on null. Receiver: null, tried calling: toString()",Flutter Error
+error: Your local changes to the following files would be overwritten by merge: api_service.dart,Git Error
+FileNotFoundError: [Errno 2] No such file or directory: 'utils.py',Python Error
+FormatException: Unexpected character at offset 355 while parsing JSON in user_model.dart,Flutter Error
+error: cannot lock ref 'refs/heads/hotfix/crash': is at 491 but expected 131,Git Error
+OperationalError: (sqlite3.OperationalError) no such table: customers,SQL Error
+CONFLICT (content): Merge conflict in app_state.dart,Git Error
+TimeoutError: Request to /api/orders timed out after 66 seconds,API Error
+Gradle build daemon disappeared unexpectedly during task lintVitalRelease,Gradle Error
+"Traceback (most recent call last):
+  File ""handlers.py"", line 124, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool for /api/auth/login,API Error
+RecursionError: maximum recursion depth exceeded in server.py,Python Error
+sqlalchemy.exc.OperationalError: table transactions has no column named amount,SQL Error
+django.db.utils.ProgrammingError: column products.price does not exist,SQL Error
+IndentationError: unexpected indent in database.py at line 431,Python Error
+IndexError: list index out of range in database.py,Python Error
+warning: LF will be replaced by CRLF in main.py,Git Error
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 139,Python Error
+warning: LF will be replaced by CRLF in login_page.dart,Git Error
+A RenderFlex overflowed by 238 pixels on the right in ProfileAvatar.,Flutter Error
+RenderFlex overflowed by 9 pixels on the bottom.,Flutter Error
+HTTP 401 Unauthorized: Invalid or missing authentication token calling /api/v2/reports,API Error
+IndentationError: unexpected indent in database.py at line 475,Python Error
+"pyodbc.ProgrammingError: ('42S02', ""[42S02] Invalid object name 'users'"")",SQL Error
+setState() called after dispose(): HomeScreen widget,Flutter Error
+HTTP 429 Too Many Requests: Rate limit exceeded on /api/payments/create,API Error
+HTTP 429 Too Many Requests: Rate limit exceeded on /api/v2/reports,API Error
+"pyodbc.ProgrammingError: ('42S02', ""[42S02] Invalid object name 'sessions'"")",SQL Error
+FileNotFoundError: [Errno 2] No such file or directory: 'database.py',Python Error
+ERROR 1054 (42S22): Unknown column 'price' in 'field list',SQL Error
+ZeroDivisionError: division by zero in handlers.py line 417,Python Error
+RecursionError: maximum recursion depth exceeded in app.py,Python Error
+Execution failed for task ':app:packageDebug'.,Gradle Error
+Invalid API key provided for /api/orders,API Error
+"type 'String' is not a subtype of type 'int' in type cast, thrown in HomeScreen",Flutter Error
+ERROR 1062 (23000): Duplicate entry for key 'user_id' in table payments,SQL Error
+warning: LF will be replaced by CRLF in server.py,Git Error
+TimeoutError: Request to /api/payments/create timed out after 144 seconds,API Error
+fatal: A branch named 'feature/dark-mode' already exists.,Git Error
+A RenderFlex overflowed by 312 pixels on the right in LoginPage.,Flutter Error
+ERROR 1064 (42000): You have an error in your SQL syntax near 'FROM orders',SQL Error
+Unable to find method 'com.android.build.gradle.internal.dsl.BaseAppModuleExtension.amount',Gradle Error
+error: cannot lock ref 'refs/heads/develop': is at 47 but expected 388,Git Error
+HTTP 400 Bad Request: missing required field 'status' calling /api/v1/users,API Error
+setState() called after dispose(): ChatBubble widget,Flutter Error
+Could not determine the dependencies of task ':app:mergeDebugResources'.,Gradle Error
+GraphQL error: Cannot query field 'created_at' on type 'Query' at /api/orders,API Error
+Minimum supported Gradle version is 7.5. Current version is 6.9.,Gradle Error
+Unable to find method 'com.android.build.gradle.internal.dsl.BaseAppModuleExtension.status',Gradle Error
+ZeroDivisionError: division by zero in models.py line 399,Python Error
+AssertionError: expected 91 but got 350 in utils.py,Python Error
+error: cannot pull with rebase: You have unstaged changes in chat_screen.dart,Git Error
+HTTP 500 Internal Server Error at /api/v1/users,API Error
+OperationalError: (sqlite3.OperationalError) no such table: sessions,SQL Error
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 36,Python Error
+IndentationError: unexpected indent in app.py at line 483,Python Error
+Unable to resolve dependency for ':app@debug/compileClasspath': Could not resolve com.squareup.retrofit2:retrofit:2.9.0,Gradle Error
+fatal: unable to access 'https://github.com/team/project.git': SSL certificate problem,Git Error
+TimeoutError: Request to /api/auth/login timed out after 483 seconds,API Error
+"pyodbc.ProgrammingError: ('42S02', ""[42S02] Invalid object name 'inventory'"")",SQL Error
+"RangeError (index): Invalid value: Valid value range is empty: 0, in chat_screen.dart",Flutter Error
+FAILURE: Build failed with an exception. Task ':app:mergeReleaseResources' failed with exit code 110.,Gradle Error
+RenderFlex overflowed by 360 pixels on the bottom.,Flutter Error
+warning: LF will be replaced by CRLF in auth.py,Git Error
+error: failed to push some refs to 'upstream/develop',Git Error
+TimeoutError: Request to /api/v2/reports timed out after 293 seconds,API Error
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool for /api/products/search,API Error
+requests.exceptions.SSLError: certificate verify failed calling /api/payments/create,API Error
+"pyodbc.ProgrammingError: ('42S02', ""[42S02] Invalid object name 'logs'"")",SQL Error
+Invalid API key provided for /api/products/search,API Error
+com.android.builder.dexing.DexArchiveMergerException: Error while merging dex archives for task mergeDebugResources,Gradle Error
+Failed assertion: line 205 pos 169: 'child != null': is not true.,Flutter Error
+AttributeError: module 'yaml' has no attribute 'run',Python Error
+502 Bad Gateway from /api/orders,API Error
+Could not determine the dependencies of task ':app:assembleRelease'.,Gradle Error
+502 Bad Gateway from /api/payments/create,API Error
+FAILURE: Build failed with an exception. Task ':app:assembleDebug' failed with exit code 390.,Gradle Error
+"Traceback (most recent call last):
+  File ""main.py"", line 89, in <module>
+TypeError: unsupported operand type(s) for +: 'int' and 'str'",Python Error
+Class 'AppDrawer' has no instance getter 'length'.,Flutter Error
+NameError: name 'name' is not defined,Python Error
+requests.exceptions.SSLError: certificate verify failed calling /api/products/search,API Error
+KeyError: 'email' when accessing dict in utils.py,Python Error

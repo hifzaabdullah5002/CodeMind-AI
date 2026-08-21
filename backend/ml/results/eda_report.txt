@@ -1,0 +1,55 @@
+
+======================================================================
+DATASET SHAPE
+======================================================================
+Rows: 540, Columns: 2
+
+======================================================================
+CLASS BALANCE
+======================================================================
+category
+Flutter Error    90
+Python Error     90
+SQL Error        90
+Gradle Error     90
+API Error        90
+Git Error        90
+
+======================================================================
+MESSAGE LENGTH (characters) BY CATEGORY
+======================================================================
+                    mean   min    max
+category                             
+API Error      70.455556  32.0  109.0
+Flutter Error  71.244444  47.0  107.0
+Git Error      65.377778  30.0   97.0
+Gradle Error   80.288889  44.0  136.0
+Python Error   65.011111  37.0  140.0
+SQL Error      68.022222  43.0   92.0
+
+======================================================================
+TOP 10 TERMS PER CATEGORY (stopwords removed)
+======================================================================
+
+API Error:
+api (95), http (34), request (23), reports (17), timeouterror (17), timed (17), out (17), after (17), seconds (17), products (16)
+
+Flutter Error:
+dart (26), type (25), value (18), called (16), null (15), failed (13), assertion (13), line (13), thrown (13), navigator (12)
+
+Git Error:
+error (52), branch (28), your (26), fatal (22), merge (19), changes (18), dart (18), cannot (17), behind (15), commits (15)
+
+Gradle Error:
+gradle (38), could (37), android (22), failed (21), build (21), com (19), version (18), resolve (17), find (16), execution (13)
+
+Python Error:
+line (23), module (17), typeerror (16), file (14), errno (12), name (10), object (9), traceback (9), most (9), recent (9)
+
+SQL Error:
+error (48), table (31), column (24), operationalerror (21), exist (19), constraint (17), programmingerror (14), key (14), does (13), sqlite (13)
+
+======================================================================
+DUPLICATE MESSAGES
+======================================================================
+Exact duplicates: 0

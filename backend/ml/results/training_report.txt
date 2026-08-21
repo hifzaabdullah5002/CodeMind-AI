@@ -1,0 +1,84 @@
+
+======================================================================
+Model: logistic_regression
+======================================================================
+               precision    recall  f1-score   support
+
+    API Error      0.900     1.000     0.947        18
+Flutter Error      1.000     0.889     0.941        18
+    Git Error      1.000     1.000     1.000        18
+ Gradle Error      0.941     0.889     0.914        18
+ Python Error      0.895     0.944     0.919        18
+    SQL Error      1.000     1.000     1.000        18
+
+     accuracy                          0.954       108
+    macro avg      0.956     0.954     0.954       108
+ weighted avg      0.956     0.954     0.954       108
+
+Confusion matrix (rows=actual, cols=predicted):
+[[18  0  0  0  0  0]
+ [ 1 16  0  1  0  0]
+ [ 0  0 18  0  0  0]
+ [ 0  0  0 16  2  0]
+ [ 1  0  0  0 17  0]
+ [ 0  0  0  0  0 18]]
+Labels order: ['API Error', 'Flutter Error', 'Git Error', 'Gradle Error', 'Python Error', 'SQL Error']
+
+======================================================================
+Model: linear_svm
+======================================================================
+               precision    recall  f1-score   support
+
+    API Error      0.900     1.000     0.947        18
+Flutter Error      1.000     0.889     0.941        18
+    Git Error      1.000     1.000     1.000        18
+ Gradle Error      0.941     0.889     0.914        18
+ Python Error      0.895     0.944     0.919        18
+    SQL Error      1.000     1.000     1.000        18
+
+     accuracy                          0.954       108
+    macro avg      0.956     0.954     0.954       108
+ weighted avg      0.956     0.954     0.954       108
+
+Confusion matrix (rows=actual, cols=predicted):
+[[18  0  0  0  0  0]
+ [ 1 16  0  1  0  0]
+ [ 0  0 18  0  0  0]
+ [ 0  0  0 16  2  0]
+ [ 1  0  0  0 17  0]
+ [ 0  0  0  0  0 18]]
+Labels order: ['API Error', 'Flutter Error', 'Git Error', 'Gradle Error', 'Python Error', 'SQL Error']
+
+======================================================================
+Model: naive_bayes
+======================================================================
+               precision    recall  f1-score   support
+
+    API Error      0.818     1.000     0.900        18
+Flutter Error      1.000     0.889     0.941        18
+    Git Error      1.000     1.000     1.000        18
+ Gradle Error      0.941     0.889     0.914        18
+ Python Error      1.000     0.944     0.971        18
+    SQL Error      1.000     1.000     1.000        18
+
+     accuracy                          0.954       108
+    macro avg      0.960     0.954     0.954       108
+ weighted avg      0.960     0.954     0.954       108
+
+Confusion matrix (rows=actual, cols=predicted):
+[[18  0  0  0  0  0]
+ [ 1 16  0  1  0  0]
+ [ 0  0 18  0  0  0]
+ [ 2  0  0 16  0  0]
+ [ 1  0  0  0 17  0]
+ [ 0  0  0  0  0 18]]
+Labels order: ['API Error', 'Flutter Error', 'Git Error', 'Gradle Error', 'Python Error', 'SQL Error']
+
+======================================================================
+MACRO F1 COMPARISON
+======================================================================
+naive_bayes: 0.9545  <-- best
+logistic_regression: 0.9536
+linear_svm: 0.9536
+
+Best model saved as best_model.joblib: naive_bayes
