@@ -14,6 +14,24 @@ An AI developer assistant with two features: semantic search over an uploaded co
 
 **Verified working end-to-end**: the full auth + multi-user flow (signup → login → per-user data isolation → IDOR protection) and the original repo-upload → chunking → embedding → chat retrieval → classification → dashboard pipeline are both covered by two runnable scripts (`backend/test_backend_smoke.py`, `backend/test_auth_smoke.py`) that exercise a live backend end-to-end — see [Testing](#testing).
 
+## Contents
+
+- [Screenshots](#screenshots)
+- [Problem statement](#problem-statement)
+- [Features](#features)
+- [Why this scope](#why-this-scope)
+- [Architecture](#architecture)
+- [Authentication](#authentication)
+- [User-specific history & data isolation](#user-specific-history--data-isolation)
+- [Dashboard](#dashboard)
+- [API reference](#api-reference)
+- [Tech stack](#tech-stack)
+- [Installation & running](#installation--running)
+- [Testing](#testing)
+- [Project structure](#project-structure)
+- [Limitations](#limitations)
+- [Future improvements](#future-improvements)
+
 ## Screenshots
 
 All screenshots below are from the app running live against the real backend — no mocked data.
