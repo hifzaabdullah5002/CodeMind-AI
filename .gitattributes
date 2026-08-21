@@ -1,0 +1,11 @@
+# Normalize line endings to LF in the repo; Git still checks out CRLF on
+# Windows where a tool expects it. Keeps diffs clean regardless of which OS
+# someone commits from.
+* text=auto eol=lf
+
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.joblib binary
+*.jar binary

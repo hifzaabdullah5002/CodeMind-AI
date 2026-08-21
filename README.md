@@ -1,5 +1,13 @@
 # CodeMind AI
 
+![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-3.27-02569B?logo=flutter&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-vector%20search-6C5CE7)
+![JWT Auth](https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white)
+![Status](https://img.shields.io/badge/status-local%20only-lightgrey)
+
 An AI developer assistant with two features: semantic search over an uploaded codebase ("chat with your repo"), and a trained ML classifier that categorizes developer error messages. Now a proper multi-user application — every account gets its own private repos, chat history, and classification history. Built as a Devwerse ML internship final project.
 
 > **Status: local only, not deployed.** This project runs entirely on `localhost` — there is no hosted/public instance, and none of the setup below requires one. It's built to be cloned and run locally for review.
