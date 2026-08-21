@@ -14,6 +14,16 @@ An AI developer assistant with two features: semantic search over an uploaded co
 
 **Verified working end-to-end**: the full auth + multi-user flow (signup → login → per-user data isolation → IDOR protection) and the original repo-upload → chunking → embedding → chat retrieval → classification → dashboard pipeline are both covered by two runnable scripts (`backend/test_backend_smoke.py`, `backend/test_auth_smoke.py`) that exercise a live backend end-to-end — see [Testing](#testing).
 
+## Screenshots
+
+All screenshots below are from the app running live against the real backend — no mocked data.
+
+| | |
+|---|---|
+| **Login** <br> ![Login screen](docs/screenshots/login.png) | **Sign up** <br> ![Signup screen](docs/screenshots/signup.png) |
+| **Dashboard** — real per-user stats, category breakdown, activity timeline <br> ![Dashboard](docs/screenshots/dashboard.png) | **Chat with your codebase** — real semantic search results <br> ![Chat screen](docs/screenshots/chat.png) |
+| **Error classifier** — live model prediction with cause/fix <br> ![Classifier screen](docs/screenshots/classifier.png) | **History** — per-user repo/prediction history <br> ![History screen](docs/screenshots/history.png) |
+
 ## Problem statement
 
 Two things developers waste time on: (1) finding your way around an unfamiliar codebase, and (2) figuring out what category an error message belongs to before you can even start debugging it. This project tackles both with a small, focused full-stack app rather than trying to be a general-purpose AI IDE.
